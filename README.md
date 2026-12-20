@@ -1,5 +1,5 @@
-# AnimeZero TV
+# CineZero
 
-Descarga de la app: https://angel388442-hue.github.io/animezero-tv/
+Descargas: https://angel388442-hue.github.io/animezero-tv/
 
-Aplicación personal para Android TV. Sin fuentes de anime incluidas.
+Aplicación personal de catálogo (películas, series y anime) para Android TV y móvil. Sin fuentes de streaming: sólo archivos personales.

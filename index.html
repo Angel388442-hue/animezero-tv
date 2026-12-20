@@ -3,31 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AnimeZero TV · Descarga</title>
+<title>CineZero · Descargas</title>
 <style>
-  body{margin:0;font-family:system-ui,sans-serif;background:#0a0a0c;color:#fff;display:flex;min-height:100vh;align-items:center;justify-content:center}
-  main{max-width:640px;padding:32px;text-align:center}
-  h1{color:#fff;margin:0 0 8px;font-size:2.2rem}
-  h1 span{color:#7c4dff}
-  p{color:#a3a3b0;line-height:1.5}
-  a.btn{display:inline-block;margin:20px 0;padding:18px 36px;border-radius:12px;background:#7c4dff;color:#fff;font-size:1.3rem;font-weight:700;text-decoration:none}
-  a.btn:focus{outline:4px solid #3d8bff}
+  body{margin:0;font-family:system-ui,sans-serif;background:#08080c;color:#f5f5f7;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  main{max-width:680px;padding:32px;text-align:center}
+  h1{margin:0 0 8px;font-size:2.4rem}
+  h1 span{background:linear-gradient(90deg,#8b5cf6,#3b82f6);-webkit-background-clip:text;color:transparent}
+  p{color:#9a9aab;line-height:1.5}
+  .cards{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:24px 0}
+  .card{background:#14141b;border-radius:14px;padding:22px;min-width:240px;flex:1}
+  .card h2{margin:0 0 6px;font-size:1.2rem}
+  a.btn{display:inline-block;margin-top:12px;padding:14px 26px;border-radius:12px;background:#8b5cf6;color:#fff;font-weight:700;text-decoration:none}
+  a.btn:focus{outline:3px solid #3b82f6}
   ol{text-align:left;color:#d0d0d8;line-height:1.7}
   .small{font-size:.85rem;color:#70707c}
 </style>
 </head>
 <body>
 <main>
-  <h1>AnimeZero <span>TV</span></h1>
-  <p>Versión 0.1.0 · Para Android TV y Google TV (Android 7.0 o superior)</p>
-  <a class="btn" href="AnimeZeroTV.apk" download>Descargar APK</a>
+  <h1>Cine<span>Zero</span></h1>
+  <p>Catálogo de películas, series y anime. Versión 0.2.0.</p>
+  <div class="cards">
+    <div class="card">
+      <h2>Para la TV</h2>
+      <p class="small">Android TV y Google TV · Android 7.0+</p>
+      <a class="btn" href="CineZero-TV.apk" download>Descargar TV</a>
+    </div>
+    <div class="card">
+      <h2>Para el móvil</h2>
+      <p class="small">Teléfonos y tabletas Android · Android 7.0+</p>
+      <a class="btn" href="CineZero-Movil.apk" download>Descargar móvil</a>
+    </div>
+  </div>
   <ol>
-    <li>En la TV, permite instalar desde orígenes desconocidos para el navegador o la app que uses (Ajustes → Seguridad y restricciones).</li>
-    <li>Pulsa el botón de descarga y abre el archivo <b>AnimeZeroTV.apk</b> desde Descargas.</li>
+    <li>Permite instalar desde orígenes desconocidos para el navegador que uses (Ajustes → Seguridad).</li>
+    <li>Pulsa el botón de tu dispositivo y abre el archivo descargado desde Descargas.</li>
     <li>Pulsa <b>Instalar</b> y luego <b>Abrir</b>.</li>
+    <li>En <b>Ajustes</b> pega tu clave de TMDB (gratuita en themoviedb.org) para ver películas y series.</li>
   </ol>
-  <p class="small">La app no incluye fuentes de anime: solo reproduce archivos personales que tú añadas. Consulta la sección de pruebas para más detalles.</p>
-  <p class="small">sha256: 205c8b8a83cc1aeb3b7ad239497f3cda65a8d9f827f43c587b99e9117a0d4ae0</p>
+  <p class="small">La app no incluye fuentes de streaming: reproduce sólo los archivos personales que añadas.</p>
+  <p class="small">sha256 TV: 59424ee1a1af7657f7d5ead42d28640fce1e1640ec0d278b13683d677da93bd4<br>sha256 móvil: 84f6c0eacc7632236a7f1b63cc1f27faebcde6410c82cac0cf0bb660d0103b2f</p>
 </main>
 </body>
 </html>
